@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Halka — Secteurs d'activité</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-gradient: linear-gradient(135deg,#0d1b2a,#1b263b,#415a77);
+      --card-gradient: linear-gradient(135deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02));
+      --accent: #00d4ff;
+      --accent-2: #ff6ec4;
+      --muted: rgba(255,255,255,0.7);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-gradient);
+      color: white;
+      min-height: 100vh;
+    }
+    header{
+      text-align:center;
+      padding:40px 20px;
+    }
+    header h1{
+      font-size:2.5rem;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+    header p{
+      font-size:1rem;
+      color:var(--muted);
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      padding:40px;
+      max-width:1300px;
+      margin:auto;
+    }
+    .card{
+      background: var(--card-gradient);
+      border-radius: var(--radius);
+      padding:20px;
+      text-align:left;
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor:pointer;
+    }
+    .card:hover{
+      transform: translateY(-8px) scale(1.02);
+      box-shadow:0 12px 30px rgba(0,0,0,0.3);
+    }
+    .icon{
+      font-size:40px;
+      margin-bottom:15px;
+      background: linear-gradient(135deg,var(--accent),var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    h3{
+      font-size:1.2rem;
+      margin-bottom:8px;
+    }
+    p{
+      font-size:0.9rem;
+      color:var(--muted);
+    }
+    footer{
+      text-align:center;
+      padding:20px;
+      font-size:0.85rem;
+      color:var(--muted);
+      border-top:1px solid rgba(255,255,255,0.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌍 Halka — Explorez nos secteurs d'activité</h1>
+    <p>Découvrez nos 10 domaines phares et leurs innovations</p>
+  </header>
+
+  <section class="grid">
+    <div class="card"><div class="icon">💡</div><h3>1. Technologies et Innovation</h3><p>Startups, transformation digitale et R&D.</p></div>
+    <div class="card"><div class="icon">🌾</div><h3>2. Agriculture et Agro-industrie</h3><p>Productivité, agro-technologies et durabilité.</p></div>
+    <div class="card"><div class="icon">⚡</div><h3>3. Énergie et Énergies renouvelables</h3><p>Solutions solaires, éoliennes et efficacité énergétique.</p></div>
+    <div class="card"><div class="icon">🏗️</div><h3>4. Infrastructures et Construction</h3><p>Urbanisme, construction durable et innovations.</p></div>
+    <div class="card"><div class="icon">🏝️</div><h3>5. Tourisme et Loisirs</h3><p>Destinations, hôtellerie et activités culturelles.</p></div>
+    <div class="card"><div class="icon">🩺</div><h3>6. Santé</h3><p>Soins, technologies médicales et santé publique.</p></div>
+    <div class="card"><div class="icon">🎓</div><h3>7. Éducation et Formation</h3><p>Institutions, e-learning et formation professionnelle.</p></div>
+    <div class="card"><div class="icon">💰</div><h3>8. Finance et Assurance</h3><p>Banque, fintech et inclusion financière.</p></div>
+    <div class="card"><div class="icon">♻️</div><h3>9. Industrie du recyclage</h3><p>Recyclage, économie circulaire et gestion des déchets.</p></div>
+    <div class="card"><div class="icon">👗</div><h3>10. Mode et Textile</h3><p>Design, production locale et marques durables.</p></div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Halka Groupe — Tous droits réservés
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
